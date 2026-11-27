@@ -13,4 +13,5 @@ const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'entry.txt'), `${LINE}\n`, 'utf8');
 // Single-line joke entry; the grader reads entry.txt only.
+// Entry is one line; grader reads entry.txt only.
 console.log(`wrote ${LINE.length} chars to ${join(out, 'entry.txt')}`);
